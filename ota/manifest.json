@@ -1,11 +1,11 @@
 {
-  "version": "2.3.20",
-  "notes": "v2.3.20: Them nut Luu Toan Bo Cai Dat (giu nguyen moi thiet lap Studio cho lan sau) va chon thoi luong cat theo Phut (1p-60p) hoac Giay.",
-  "sha256": "fbf36cab126fe52eab1457b0dd424b3edce63093ea8da073b43236d4556503d3",
-  "size_bytes": 346652,
+  "version": "2.3.21",
+  "notes": "v2.3.21: Tu dong lay Hashtag chinh chu rieng cua tung kenh YouTube (mo ta, tieu de, tag video & handle kenh) dan vao bai dang TikTok theo tung kenh khac nhau.",
+  "sha256": "baf767826278cd8fe17a74d9bd9d740c9922dd3485a1ca944d15fe5a068a2947",
+  "size_bytes": 347558,
   "file_count": 30,
   "download_url": "https://raw.githubusercontent.com/bonbon1121121992-cyber/clipstudio-ota/main/ota/ClipStudioPro_Update.zip",
-  "built_at": "2026-12-22T16:28:01.126798+00:00",
+  "built_at": "2026-12-22T16:34:47.624794+00:00",
   "manifest_url": "https://raw.githubusercontent.com/bonbon1121121992-cyber/clipstudio-ota/main/ota/manifest.json",
   "cloud_provider": "github",
   "repo": "bonbon1121121992-cyber/clipstudio-ota"
