@@ -1,11 +1,11 @@
 {
-  "version": "2.3.8",
-  "notes": "v2.3.8: Quet kenh YouTube My/Phap/Han ra video ngay 1 + Logo thuong hieu + Cap nhat 1 cham tu xa 24/7 (khong can dan link, sach 100% khong chua key/video).",
-  "sha256": "dfff73632ea42ad8042934e7b94ca62eae97ad796df7480d09f54cabd9e8b234",
-  "size_bytes": 341099,
+  "version": "2.3.17",
+  "notes": "v2.3.17: Va loi day GitHub lan 2 (422 sha), dong bo update_channel.json ngay luot dau, an bang phat hanh Tool Me tren may Tool Con.",
+  "sha256": "d50ee7575aff2123074025c6ea5be8fd615bac235c78a23537854c7775d5f29b",
+  "size_bytes": 341402,
   "file_count": 30,
   "download_url": "https://raw.githubusercontent.com/bonbon1121121992-cyber/clipstudio-ota/main/ota/ClipStudioPro_Update.zip",
-  "built_at": "2026-12-22T15:23:12.683091+00:00",
+  "built_at": "2026-12-22T15:59:19.632626+00:00",
   "manifest_url": "https://raw.githubusercontent.com/bonbon1121121992-cyber/clipstudio-ota/main/ota/manifest.json",
   "cloud_provider": "github",
   "repo": "bonbon1121121992-cyber/clipstudio-ota"
