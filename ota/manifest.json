@@ -1,11 +1,11 @@
 {
-  "version": "2.3.19",
-  "notes": "v2.3.19: Them chon nhanh thoi luong cat (15s-180s), keo tay do rong/cao khung hinh (Width/Height %), keo tay vi tri Sub (5%-95%), 9 kieu chu (Font) va 10 hieu ung chu cho Tieu de & Phu de.",
-  "sha256": "444ac6829609458414ac63328ecb2f5ecc3b5e35b223f13677b5794d0f3ab1d1",
-  "size_bytes": 345523,
+  "version": "2.3.20",
+  "notes": "v2.3.20: Them nut Luu Toan Bo Cai Dat (giu nguyen moi thiet lap Studio cho lan sau) va chon thoi luong cat theo Phut (1p-60p) hoac Giay.",
+  "sha256": "fbf36cab126fe52eab1457b0dd424b3edce63093ea8da073b43236d4556503d3",
+  "size_bytes": 346652,
   "file_count": 30,
   "download_url": "https://raw.githubusercontent.com/bonbon1121121992-cyber/clipstudio-ota/main/ota/ClipStudioPro_Update.zip",
-  "built_at": "2026-12-22T16:21:21.071232+00:00",
+  "built_at": "2026-12-22T16:28:01.126798+00:00",
   "manifest_url": "https://raw.githubusercontent.com/bonbon1121121992-cyber/clipstudio-ota/main/ota/manifest.json",
   "cloud_provider": "github",
   "repo": "bonbon1121121992-cyber/clipstudio-ota"
