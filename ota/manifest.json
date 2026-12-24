@@ -1,11 +1,11 @@
 {
-  "version": "2.3.26",
-  "notes": "v2.3.26: Cap nhat bo logo ClipStudio Pro moi (vuong bo tron cam am + chu C kep & sao 4 canh) cho ca giao dien web, favicon va bieu tuong Desktop.",
-  "sha256": "0d93bd380874ca691a79d0ae47a6244dc1f782eda4038854cd5e501b25b341ee",
-  "size_bytes": 372356,
+  "version": "2.3.27",
+  "notes": "v2.3.27: Tich hop san muc Huong Dan Su Dung chi tiet ngay trong tool (nut Huong Dan tren thanh dau, 6 muc tra cuu nhanh & nut Copy gui ban).",
+  "sha256": "193b4dec7e2d75a30b2b07b8bd0b9f813e1fcaefda92c5519a2aff8076cb5d09",
+  "size_bytes": 376487,
   "file_count": 30,
   "download_url": "https://raw.githubusercontent.com/bonbon1121121992-cyber/clipstudio-ota/main/ota/ClipStudioPro_Update.zip",
-  "built_at": "2026-12-24T07:30:27.552558+00:00",
+  "built_at": "2026-12-24T11:16:09.775071+00:00",
   "manifest_url": "https://raw.githubusercontent.com/bonbon1121121992-cyber/clipstudio-ota/main/ota/manifest.json",
   "cloud_provider": "github",
   "repo": "bonbon1121121992-cyber/clipstudio-ota"
