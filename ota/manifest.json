@@ -1,11 +1,11 @@
 {
-  "version": "2.3.27",
-  "notes": "v2.3.27: Tich hop san muc Huong Dan Su Dung chi tiet ngay trong tool (nut Huong Dan tren thanh dau, 6 muc tra cuu nhanh & nut Copy gui ban).",
-  "sha256": "193b4dec7e2d75a30b2b07b8bd0b9f813e1fcaefda92c5519a2aff8076cb5d09",
-  "size_bytes": 376487,
-  "file_count": 30,
+  "version": "2.3.28",
+  "notes": "v2.3.28: He thong Chong Crack & Khoa/Mo Key tu xa 0d/thang (Ed25519 Anti-Tamper, chong tua gio, khoa/mo key 24/7 qua GitHub OTA + Cloudflare Workers KV).",
+  "sha256": "27a06285d4329c94d10eda7f3227f3240c25a3b6e01a2a01005dce75d2ce4bb6",
+  "size_bytes": 385302,
+  "file_count": 31,
   "download_url": "https://raw.githubusercontent.com/bonbon1121121992-cyber/clipstudio-ota/main/ota/ClipStudioPro_Update.zip",
-  "built_at": "2026-12-24T11:16:09.775071+00:00",
+  "built_at": "2026-12-24T15:02:35.172800+00:00",
   "manifest_url": "https://raw.githubusercontent.com/bonbon1121121992-cyber/clipstudio-ota/main/ota/manifest.json",
   "cloud_provider": "github",
   "repo": "bonbon1121121992-cyber/clipstudio-ota"
