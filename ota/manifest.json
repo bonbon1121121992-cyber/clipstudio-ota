@@ -1,11 +1,11 @@
 {
-  "version": "2.3.28",
-  "notes": "v2.3.28: He thong Chong Crack & Khoa/Mo Key tu xa 0d/thang (Ed25519 Anti-Tamper, chong tua gio, khoa/mo key 24/7 qua GitHub OTA + Cloudflare Workers KV).",
-  "sha256": "27a06285d4329c94d10eda7f3227f3240c25a3b6e01a2a01005dce75d2ce4bb6",
-  "size_bytes": 385302,
+  "version": "2.3.29",
+  "notes": "v2.3.28: Tich hop he thong Chong Crack & Khoa/Mo Key tu xa 0d/thang (Ky chong sua file Ed25519, chong tua nguoc gio Windows, khoa/mo key 24/7 qua GitHub OTA + Cloudflare Workers KV).",
+  "sha256": "a8308345d5106839028e16ed21bf08e28eb98e8dbf4eeba45ca091b4f5647c67",
+  "size_bytes": 387756,
   "file_count": 31,
   "download_url": "https://raw.githubusercontent.com/bonbon1121121992-cyber/clipstudio-ota/main/ota/ClipStudioPro_Update.zip",
-  "built_at": "2026-12-24T15:02:35.172800+00:00",
+  "built_at": "2026-12-24T16:25:58.089218+00:00",
   "manifest_url": "https://raw.githubusercontent.com/bonbon1121121992-cyber/clipstudio-ota/main/ota/manifest.json",
   "cloud_provider": "github",
   "repo": "bonbon1121121992-cyber/clipstudio-ota"
