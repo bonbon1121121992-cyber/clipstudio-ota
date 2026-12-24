@@ -1,11 +1,11 @@
 {
-  "version": "2.3.25",
-  "notes": "v2.3.25: Giao dien Obsidian Carbon & Warm Amber Pro Workstation (Hub 3 cot Bento, 01-06 Pipeline, Monitor 9:16 + VU Meter).",
-  "sha256": "abb9b2c6399454a64668ee414b78e8091ea57ced20a51b28812a8db2cf3fd1b7",
-  "size_bytes": 357194,
+  "version": "2.3.26",
+  "notes": "v2.3.26: Cap nhat bo logo ClipStudio Pro moi (vuong bo tron cam am + chu C kep & sao 4 canh) cho ca giao dien web, favicon va bieu tuong Desktop.",
+  "sha256": "0d93bd380874ca691a79d0ae47a6244dc1f782eda4038854cd5e501b25b341ee",
+  "size_bytes": 372356,
   "file_count": 30,
   "download_url": "https://raw.githubusercontent.com/bonbon1121121992-cyber/clipstudio-ota/main/ota/ClipStudioPro_Update.zip",
-  "built_at": "2026-12-24T07:25:10.524379+00:00",
+  "built_at": "2026-12-24T07:30:27.552558+00:00",
   "manifest_url": "https://raw.githubusercontent.com/bonbon1121121992-cyber/clipstudio-ota/main/ota/manifest.json",
   "cloud_provider": "github",
   "repo": "bonbon1121121992-cyber/clipstudio-ota"
