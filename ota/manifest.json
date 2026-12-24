@@ -1,11 +1,11 @@
 {
-  "version": "2.3.24",
-  "notes": "v2.3.24: Tang/giam toc do video bang tay (0.50x-2.00x, nut +/-, nhap so & chon nhanh) va dong bo cai dat Studio sang toan bo kenh Theo Doi (giu nguyen Tab Chrome 1-1).",
-  "sha256": "a6fac6a207b86f401ee9d7c77e62b573607ec6c0ca7d2b5dff03059d44da1601",
-  "size_bytes": 354720,
+  "version": "2.3.25",
+  "notes": "v2.3.25: Giao dien Obsidian Carbon & Warm Amber Pro Workstation (Hub 3 cot Bento, 01-06 Pipeline, Monitor 9:16 + VU Meter).",
+  "sha256": "abb9b2c6399454a64668ee414b78e8091ea57ced20a51b28812a8db2cf3fd1b7",
+  "size_bytes": 357194,
   "file_count": 30,
   "download_url": "https://raw.githubusercontent.com/bonbon1121121992-cyber/clipstudio-ota/main/ota/ClipStudioPro_Update.zip",
-  "built_at": "2026-12-24T06:59:20.374238+00:00",
+  "built_at": "2026-12-24T07:25:10.524379+00:00",
   "manifest_url": "https://raw.githubusercontent.com/bonbon1121121992-cyber/clipstudio-ota/main/ota/manifest.json",
   "cloud_provider": "github",
   "repo": "bonbon1121121992-cyber/clipstudio-ota"
