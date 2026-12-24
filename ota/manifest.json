@@ -1,11 +1,11 @@
 {
-  "version": "2.3.22",
-  "notes": "v2.3.22: Gan Proxy rieng doc lap cho tung Tab Chrome TikTok (HTTP/HTTPS/SOCKS5, ip:port:user:pass, cach ly profile & chan ro ri WebRTC IP, nut Check IP truc tiep).",
-  "sha256": "594dfba1687b6219b9fc2e59a338af3610438f3a4408fa0d1a87c4d7a3ded270",
-  "size_bytes": 351569,
+  "version": "2.3.23",
+  "notes": "v2.3.23: Them chon Mui gio (Timezone) & Ngon ngu (Locale) rieng cho tung Tab Chrome (My, Phap, Han, Viet Nam, Anh, Nhat) de dong bo chuan theo Proxy cua tung kenh.",
+  "sha256": "ef9ae551bf03b579363e4bff9e6a546968a1a982ec33b2c611399b9eac008d56",
+  "size_bytes": 353094,
   "file_count": 30,
   "download_url": "https://raw.githubusercontent.com/bonbon1121121992-cyber/clipstudio-ota/main/ota/ClipStudioPro_Update.zip",
-  "built_at": "2026-12-24T03:37:01.817105+00:00",
+  "built_at": "2026-12-24T06:16:41.554146+00:00",
   "manifest_url": "https://raw.githubusercontent.com/bonbon1121121992-cyber/clipstudio-ota/main/ota/manifest.json",
   "cloud_provider": "github",
   "repo": "bonbon1121121992-cyber/clipstudio-ota"
