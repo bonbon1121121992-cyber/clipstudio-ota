@@ -1,11 +1,11 @@
 {
-  "version": "2.3.36",
-  "notes": "v2.3.36: Ho tro Theo Doi kenh chi dang YouTube Shorts (tu dong quet /shorts & RSS fallback) + truyen day du Che Logo & Che canh nhay cam.",
-  "sha256": "81d262ffed5f8528333b2bba11c0eab3a1f1ee6e0d0edccee7c25d26eff212ab",
-  "size_bytes": 401080,
+  "version": "2.3.37",
+  "notes": "v2.3.37: Them Bang Theo Doi Tien Do Cat & Dang Video truc tiep (xem duoc o moi tab, 4 chang Tai nguon -> Cat 9:16 -> Phu de -> Dang TikTok, % tung Part va nhat ky truc tiep).",
+  "sha256": "703e6a066ed5373089fd63abeefc3a91013f2b2c9dfcc62fcdc92473c178f171",
+  "size_bytes": 403266,
   "file_count": 32,
   "download_url": "https://raw.githubusercontent.com/bonbon1121121992-cyber/clipstudio-ota/main/ota/ClipStudioPro_Update.zip",
-  "built_at": "2026-12-25T18:11:16.229946+00:00",
+  "built_at": "2026-12-25T19:02:05.717614+00:00",
   "manifest_url": "https://raw.githubusercontent.com/bonbon1121121992-cyber/clipstudio-ota/main/ota/manifest.json",
   "cloud_provider": "github",
   "repo": "bonbon1121121992-cyber/clipstudio-ota"
