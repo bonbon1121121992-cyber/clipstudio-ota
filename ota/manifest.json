@@ -1,11 +1,11 @@
 {
-  "version": "2.3.35",
-  "notes": "v2.3.35: Tu dong dong bo 100% theo thoi gian thuc giua tab Studio va toan bo kenh Theo Doi (giu nguyen Tab Chrome 1-1).",
-  "sha256": "c074462c4b6c086c130111b5881e43582312479e8bfa74af2878cd78f6f2615b",
-  "size_bytes": 400165,
+  "version": "2.3.36",
+  "notes": "v2.3.36: Ho tro Theo Doi kenh chi dang YouTube Shorts (tu dong quet /shorts & RSS fallback) + truyen day du Che Logo & Che canh nhay cam.",
+  "sha256": "81d262ffed5f8528333b2bba11c0eab3a1f1ee6e0d0edccee7c25d26eff212ab",
+  "size_bytes": 401080,
   "file_count": 32,
   "download_url": "https://raw.githubusercontent.com/bonbon1121121992-cyber/clipstudio-ota/main/ota/ClipStudioPro_Update.zip",
-  "built_at": "2026-12-25T17:55:38.333230+00:00",
+  "built_at": "2026-12-25T18:11:16.229946+00:00",
   "manifest_url": "https://raw.githubusercontent.com/bonbon1121121992-cyber/clipstudio-ota/main/ota/manifest.json",
   "cloud_provider": "github",
   "repo": "bonbon1121121992-cyber/clipstudio-ota"
