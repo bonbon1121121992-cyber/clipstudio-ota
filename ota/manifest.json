@@ -1,11 +1,11 @@
 {
-  "version": "2.3.39",
-  "notes": "v2.3.39: Them Bang Thong Bao Bang Chu truc tiep o thanh Dock duoi cung (phan mau xanh/cam/do, hien thi dong chu moi nhat ngay ca khi thu gon, nut Copy & Xoa man hinh).",
-  "sha256": "f50622641083b54d532eae9e65c9003b1cf390bd7f4fd4d82bff8e7078d0bd1f",
-  "size_bytes": 406893,
+  "version": "2.3.40",
+  "notes": "v2.3.40: Sua dut diem loi chon 'Toi da 3 clip' tren 1 kenh Theo Doi bi reset hoac anh huong kenh khac.",
+  "sha256": "bd07dfead47526ff5d770400e72e7b11841b6121a737a5b28f6774a0e6fed6bd",
+  "size_bytes": 407022,
   "file_count": 32,
   "download_url": "https://raw.githubusercontent.com/bonbon1121121992-cyber/clipstudio-ota/main/ota/ClipStudioPro_Update.zip",
-  "built_at": "2026-12-25T19:09:48.738204+00:00",
+  "built_at": "2026-12-25T19:12:56.544864+00:00",
   "manifest_url": "https://raw.githubusercontent.com/bonbon1121121992-cyber/clipstudio-ota/main/ota/manifest.json",
   "cloud_provider": "github",
   "repo": "bonbon1121121992-cyber/clipstudio-ota"
