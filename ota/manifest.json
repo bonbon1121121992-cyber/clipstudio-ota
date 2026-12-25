@@ -1,11 +1,11 @@
 {
   "version": "2.3.30",
   "notes": "v2.3.30: Xac nhan dang nhap Proxy truc tiep tren Chrome truoc khi vao TikTok, cho video tai du 100% moi an Dang va cho xac nhan xong moi tu tat Tab Chrome.",
-  "sha256": "aed56a2ee159ec1c2cb9ae84667bcb2fed2efba83331f9788af7df04e2a50374",
-  "size_bytes": 391959,
+  "sha256": "e1e11b7cabe6f8a5ce16cdb6b58a159043a10d3a9e2b09bca0b6357bd474048b",
+  "size_bytes": 391968,
   "file_count": 31,
   "download_url": "https://raw.githubusercontent.com/bonbon1121121992-cyber/clipstudio-ota/main/ota/ClipStudioPro_Update.zip",
-  "built_at": "2026-12-25T15:21:56.819861+00:00",
+  "built_at": "2026-12-25T15:23:33.525184+00:00",
   "manifest_url": "https://raw.githubusercontent.com/bonbon1121121992-cyber/clipstudio-ota/main/ota/manifest.json",
   "cloud_provider": "github",
   "repo": "bonbon1121121992-cyber/clipstudio-ota"
