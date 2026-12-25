@@ -1,11 +1,11 @@
 {
-  "version": "2.3.33",
-  "notes": "v2.3.33: Them nut 'Thay Proxy' tren tung Tab Chrome (cua so doi Proxy nhanh, Check IP & Ping truoc khi luu, tu dong bo Mui gio theo Proxy moi).",
-  "sha256": "a72b2f97b1bcf0bc9d908ad688c2ef81eda3e1fa74dffdd09c06c812290ba134",
-  "size_bytes": 396826,
+  "version": "2.3.34",
+  "notes": "v2.3.34: Them chuc nang Che Logo kenh khac (FFmpeg delogo 4 goc) va Che canh nhay cam sung dan/mau me (Loc diu mau mau Offline + AI Gemini quet & lam mo dung giay nhay cam).",
+  "sha256": "ea9def3b4a4d46fd02904345b5461bbb6ad835131d11f9be43e849a5c28a0004",
+  "size_bytes": 399636,
   "file_count": 32,
   "download_url": "https://raw.githubusercontent.com/bonbon1121121992-cyber/clipstudio-ota/main/ota/ClipStudioPro_Update.zip",
-  "built_at": "2026-12-25T17:25:28.929260+00:00",
+  "built_at": "2026-12-25T17:35:10.559548+00:00",
   "manifest_url": "https://raw.githubusercontent.com/bonbon1121121992-cyber/clipstudio-ota/main/ota/manifest.json",
   "cloud_provider": "github",
   "repo": "bonbon1121121992-cyber/clipstudio-ota"
