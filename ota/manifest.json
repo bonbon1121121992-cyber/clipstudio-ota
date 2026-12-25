@@ -1,11 +1,11 @@
 {
-  "version": "2.3.40",
-  "notes": "v2.3.40: Sua dut diem loi chon 'Toi da 3 clip' tren 1 kenh Theo Doi bi reset hoac anh huong kenh khac.",
-  "sha256": "bd07dfead47526ff5d770400e72e7b11841b6121a737a5b28f6774a0e6fed6bd",
-  "size_bytes": 407022,
-  "file_count": 32,
+  "version": "2.3.41",
+  "notes": "v2.3.41: Them 2 nut Che Do Nghi Treo May 24/7 trong tab Theo Doi (Eco Idle tat man hinh/ha xung CPU + Ngu Sau tat den LED & tu thuc day dung gio vang).",
+  "sha256": "3bdb999b26aec50910179ea34c68b2bc77bd1536fcd8399afb32007db195121d",
+  "size_bytes": 412630,
+  "file_count": 33,
   "download_url": "https://raw.githubusercontent.com/bonbon1121121992-cyber/clipstudio-ota/main/ota/ClipStudioPro_Update.zip",
-  "built_at": "2026-12-25T19:12:56.544864+00:00",
+  "built_at": "2026-12-25T19:27:45.835543+00:00",
   "manifest_url": "https://raw.githubusercontent.com/bonbon1121121992-cyber/clipstudio-ota/main/ota/manifest.json",
   "cloud_provider": "github",
   "repo": "bonbon1121121992-cyber/clipstudio-ota"
