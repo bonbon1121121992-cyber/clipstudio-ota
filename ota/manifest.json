@@ -1,11 +1,11 @@
 {
-  "version": "2.3.31",
-  "notes": "v2.3.31: Local Authenticated Proxy Relay — gan thang Proxy (HTTP/HTTPS/SOCKS5 co user:pass) vao Chrome ngay khi mo len, khong can extension, khong hoi mat khau Proxy.",
-  "sha256": "c64d565d7a4e498f24d5e9773a766d33bfb3ab1c3083b5cddb459e37366d2e34",
-  "size_bytes": 395161,
+  "version": "2.3.32",
+  "notes": "v2.3.32: Toi uu toc do Local Proxy Relay (TCP_NODELAY, cache DNS IPv4 tranh tre IPv6, bo dem 256KB) giup Chrome & upload TikTok qua Proxy nhanh hon.",
+  "sha256": "270003f4cc92b408456a4f8a8b9ee471d7068760d7c73e686a41623416724f3b",
+  "size_bytes": 395617,
   "file_count": 32,
   "download_url": "https://raw.githubusercontent.com/bonbon1121121992-cyber/clipstudio-ota/main/ota/ClipStudioPro_Update.zip",
-  "built_at": "2026-12-25T15:43:27.979825+00:00",
+  "built_at": "2026-12-25T15:56:08.092785+00:00",
   "manifest_url": "https://raw.githubusercontent.com/bonbon1121121992-cyber/clipstudio-ota/main/ota/manifest.json",
   "cloud_provider": "github",
   "repo": "bonbon1121121992-cyber/clipstudio-ota"
