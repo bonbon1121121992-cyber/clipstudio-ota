@@ -1,11 +1,11 @@
 {
-  "version": "2.3.41",
-  "notes": "v2.3.41: Them 2 nut Che Do Nghi Treo May 24/7 trong tab Theo Doi (Eco Idle tat man hinh/ha xung CPU + Ngu Sau tat den LED & tu thuc day dung gio vang).",
-  "sha256": "3bdb999b26aec50910179ea34c68b2bc77bd1536fcd8399afb32007db195121d",
-  "size_bytes": 412630,
+  "version": "2.3.42",
+  "notes": "v2.3.42: Theo Doi uu tien chi lay & dang duy nhat 1 video MOI NHAT moi luot quet, tu bo qua video cu da qua moc de dang sieu nhanh.",
+  "sha256": "d9c8d0e6817e16dea7942a33e3697bfa4eabe75bf395831229689c09bddab180",
+  "size_bytes": 412718,
   "file_count": 33,
   "download_url": "https://raw.githubusercontent.com/bonbon1121121992-cyber/clipstudio-ota/main/ota/ClipStudioPro_Update.zip",
-  "built_at": "2026-12-25T19:27:45.835543+00:00",
+  "built_at": "2026-12-25T19:42:40.859282+00:00",
   "manifest_url": "https://raw.githubusercontent.com/bonbon1121121992-cyber/clipstudio-ota/main/ota/manifest.json",
   "cloud_provider": "github",
   "repo": "bonbon1121121992-cyber/clipstudio-ota"
