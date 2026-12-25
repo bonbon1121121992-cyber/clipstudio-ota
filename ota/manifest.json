@@ -1,11 +1,11 @@
 {
-  "version": "2.3.38",
-  "notes": "v2.3.38: Thanh Dock co dinh o day man hinh theo doi truc tiep Tien Do Cat & Dang, Tien Do Quet Kenh va Thong Bao Loi noi bat o moi tab.",
-  "sha256": "48324a2783d2591df1994d13cb2c7d3176e4793b93c4ad54cfca2bbb1b3f830a",
-  "size_bytes": 405924,
+  "version": "2.3.39",
+  "notes": "v2.3.39: Them Bang Thong Bao Bang Chu truc tiep o thanh Dock duoi cung (phan mau xanh/cam/do, hien thi dong chu moi nhat ngay ca khi thu gon, nut Copy & Xoa man hinh).",
+  "sha256": "f50622641083b54d532eae9e65c9003b1cf390bd7f4fd4d82bff8e7078d0bd1f",
+  "size_bytes": 406893,
   "file_count": 32,
   "download_url": "https://raw.githubusercontent.com/bonbon1121121992-cyber/clipstudio-ota/main/ota/ClipStudioPro_Update.zip",
-  "built_at": "2026-12-25T19:07:00.528407+00:00",
+  "built_at": "2026-12-25T19:09:48.738204+00:00",
   "manifest_url": "https://raw.githubusercontent.com/bonbon1121121992-cyber/clipstudio-ota/main/ota/manifest.json",
   "cloud_provider": "github",
   "repo": "bonbon1121121992-cyber/clipstudio-ota"
