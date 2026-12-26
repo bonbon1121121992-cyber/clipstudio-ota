@@ -1,11 +1,11 @@
 {
-  "version": "2.3.53",
-  "notes": "v2.3.53: Sua loi tai nham phu de tieng Viet khi chon Tieng Anh (en) — uu tien dung phu de & tieu de Tieng Anh chuan My.",
-  "sha256": "2acc9eaaabef32713bc128fd17a379f8fc0a6e0d29e78ca826c5491315d7b684",
-  "size_bytes": 415423,
+  "version": "2.3.54",
+  "notes": "v2.3.54: Thong bao Telegram chi tiet tung buoc giong VietHoa FB Pro (phat hien video moi -> tai xong -> cat xong -> dang TikTok thanh cong/loi tung clip -> tu thuc day & tu ngu).",
+  "sha256": "7dcde147e17ffa909a268246d5c92a4f2e9e33f5ad17dd22f1a632a08c099b49",
+  "size_bytes": 415989,
   "file_count": 33,
   "download_url": "https://raw.githubusercontent.com/bonbon1121121992-cyber/clipstudio-ota/main/ota/ClipStudioPro_Update.zip",
-  "built_at": "2026-12-26T06:32:00.135805+00:00",
+  "built_at": "2026-12-26T06:52:47.475788+00:00",
   "manifest_url": "https://raw.githubusercontent.com/bonbon1121121992-cyber/clipstudio-ota/main/ota/manifest.json",
   "cloud_provider": "github",
   "repo": "bonbon1121121992-cyber/clipstudio-ota"
