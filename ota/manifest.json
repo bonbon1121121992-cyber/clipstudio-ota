@@ -1,11 +1,11 @@
 {
-  "version": "2.3.43",
-  "notes": "v2.3.43: Giu may thuc du 45 phut sau khi Wake Timer danh thuc (chan loi Windows tu ngu lai sau 2 phut Unattended Sleep).",
-  "sha256": "e7fb859ef27165dc357a16b27af998322b80f5ab747a1be39da518bf7794b378",
-  "size_bytes": 413047,
+  "version": "2.3.44",
+  "notes": "v2.3.44: Quet kenh Theo Doi uu tien YouTube RSS sieu nhanh + tu cho 4s thu lai khi may vua ngu day card mang chua kip ket noi.",
+  "sha256": "3f0bc632e633862b8acdbcce730a94e5c39d9a612da42e4f10e271a27e4d572b",
+  "size_bytes": 413174,
   "file_count": 33,
   "download_url": "https://raw.githubusercontent.com/bonbon1121121992-cyber/clipstudio-ota/main/ota/ClipStudioPro_Update.zip",
-  "built_at": "2026-12-26T00:08:13.143765+00:00",
+  "built_at": "2026-12-26T03:40:34.757416+00:00",
   "manifest_url": "https://raw.githubusercontent.com/bonbon1121121992-cyber/clipstudio-ota/main/ota/manifest.json",
   "cloud_provider": "github",
   "repo": "bonbon1121121992-cyber/clipstudio-ota"
