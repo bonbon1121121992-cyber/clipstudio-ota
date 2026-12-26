@@ -1,12 +1,12 @@
 {
-  "version": "2.3.54",
-  "notes": "v2.3.54: Thong bao Telegram chi tiet tung buoc giong VietHoa FB Pro (phat hien video moi -> tai xong -> cat xong -> dang TikTok thanh cong/loi tung clip -> tu thuc day & tu ngu).",
-  "sha256": "7dcde147e17ffa909a268246d5c92a4f2e9e33f5ad17dd22f1a632a08c099b49",
-  "size_bytes": 415989,
+  "version": "2.3.55",
+  "notes": "Tăng tốc x50 tải YouTube (luồng HLS + chỉ tải đoạn cắt thay vì cả video 1 tiếng, sửa lỗi treo 4 phút phụ đề 429), tăng tốc 30% cắt FFmpeg, sửa lỗi dấu nháy đơn tiếng Anh.",
+  "sha256": "b7659a9351244cf12847e9cf6a54fc03132799ef28a609d65bd74f66757622fb",
+  "size_bytes": 417065,
   "file_count": 33,
-  "download_url": "https://raw.githubusercontent.com/bonbon1121121992-cyber/clipstudio-ota/main/ota/ClipStudioPro_Update.zip",
-  "built_at": "2026-12-26T06:52:47.475788+00:00",
-  "manifest_url": "https://raw.githubusercontent.com/bonbon1121121992-cyber/clipstudio-ota/main/ota/manifest.json",
-  "cloud_provider": "github",
-  "repo": "bonbon1121121992-cyber/clipstudio-ota"
+  "download_url": "/api/update/bundle.zip",
+  "built_at": "2026-12-26T07:05:43.993472+00:00",
+  "bundle_file": "ClipStudioPro_Update.zip",
+  "bridge_dir": "C:\\Users\\LUAN\\Desktop\\ClipStudioPro_Bridge",
+  "http_url": ""
 }
