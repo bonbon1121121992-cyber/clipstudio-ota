@@ -1,11 +1,11 @@
 {
-  "version": "2.3.58",
-  "notes": "Gia cố toàn diện luồng Tải -> Phụ đề -> Cắt -> Đăng TikTok: tự thử lại khi mạng/Proxy chập chờn, bảo vệ AI Blur không làm văng FFmpeg, tự điều chỉnh video ngắn hơn mốc cắt, cảnh báo rõ khi Proxy hết hạn.",
-  "sha256": "19cae7d8425888c8d6e85c0d6184b77087be23adc58d48a6374170671d4bfafb",
+  "version": "2.3.59",
+  "notes": "Sửa triệt để lỗi net::ERR_INVALID_AUTH_CREDENTIALS khi Chrome mở TikTok Studio bằng cách định tuyến toàn bộ Proxy có tài khoản/mật khẩu qua LocalProxyRelay nội bộ.",
+  "sha256": "619102b7e512e5fe53a53e10df86f45326b987d1496edd86de2e4e1ebdcba2f1",
   "size_bytes": 419008,
   "file_count": 33,
   "download_url": "/api/update/bundle.zip",
-  "built_at": "2026-12-26T08:05:07.152947+00:00",
+  "built_at": "2026-12-26T08:14:39.465261+00:00",
   "bundle_file": "ClipStudioPro_Update.zip",
   "bridge_dir": "C:\\Users\\LUAN\\Desktop\\ClipStudioPro_Bridge",
   "http_url": ""
