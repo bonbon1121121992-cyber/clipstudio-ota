@@ -1,11 +1,11 @@
 {
-  "version": "2.3.57",
-  "notes": "Tự động nhận diện & bỏ qua vĩnh viễn video Hội viên (Members-only), Riêng tư, Công chiếu (Premiere), 18+ khi theo dõi kênh — không lặp báo lỗi kênh #6 và tự nhảy sang video công khai tiếp theo.",
-  "sha256": "77e756f614579884ec4e782ed6ea4ccd95092a372de0814b2c4ca7d45dfecd1b",
-  "size_bytes": 418618,
+  "version": "2.3.58",
+  "notes": "Gia cố toàn diện luồng Tải -> Phụ đề -> Cắt -> Đăng TikTok: tự thử lại khi mạng/Proxy chập chờn, bảo vệ AI Blur không làm văng FFmpeg, tự điều chỉnh video ngắn hơn mốc cắt, cảnh báo rõ khi Proxy hết hạn.",
+  "sha256": "19cae7d8425888c8d6e85c0d6184b77087be23adc58d48a6374170671d4bfafb",
+  "size_bytes": 419008,
   "file_count": 33,
   "download_url": "/api/update/bundle.zip",
-  "built_at": "2026-12-26T08:02:32.095873+00:00",
+  "built_at": "2026-12-26T08:05:07.152947+00:00",
   "bundle_file": "ClipStudioPro_Update.zip",
   "bridge_dir": "C:\\Users\\LUAN\\Desktop\\ClipStudioPro_Bridge",
   "http_url": ""
