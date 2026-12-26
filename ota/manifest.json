@@ -1,11 +1,11 @@
 {
-  "version": "2.3.48",
-  "notes": "v2.3.48: Khoa giu may thuc TUYET DOI den khi cat & dang TikTok xong xuoi 100%, sau do cho 60s on dinh roi moi tu cho may ngu sau (tat quat & LED).",
-  "sha256": "ea903671eac8a71222e071486d44a32919e9c282befae2d4f19d45bd43022ee9",
-  "size_bytes": 414352,
+  "version": "2.3.49",
+  "notes": "v2.3.49: Chi mo Chrome sau khi video da cat xong 100% (bo mo som song song khi dang cat).",
+  "sha256": "eb301721efd130a22d76fe28492915917f44bb031b4fc07f702e26fa73242587",
+  "size_bytes": 414190,
   "file_count": 33,
   "download_url": "https://raw.githubusercontent.com/bonbon1121121992-cyber/clipstudio-ota/main/ota/ClipStudioPro_Update.zip",
-  "built_at": "2026-12-26T04:59:47.692070+00:00",
+  "built_at": "2026-12-26T05:57:35.464064+00:00",
   "manifest_url": "https://raw.githubusercontent.com/bonbon1121121992-cyber/clipstudio-ota/main/ota/manifest.json",
   "cloud_provider": "github",
   "repo": "bonbon1121121992-cyber/clipstudio-ota"
