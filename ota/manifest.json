@@ -1,11 +1,11 @@
 {
-  "version": "2.3.44",
-  "notes": "v2.3.44: Quet kenh Theo Doi uu tien YouTube RSS sieu nhanh + tu cho 4s thu lai khi may vua ngu day card mang chua kip ket noi.",
-  "sha256": "3f0bc632e633862b8acdbcce730a94e5c39d9a612da42e4f10e271a27e4d572b",
-  "size_bytes": 413174,
+  "version": "2.3.45",
+  "notes": "v2.3.45: Cho phep nhap nhanh moc thoi gian cat dang '00:50' (tu hieu la '00:00-00:50') khong con bao loi.",
+  "sha256": "3a123252dfe47ce76facfa204048366a9b6c986f943bea484ad4592d004da6a3",
+  "size_bytes": 413192,
   "file_count": 33,
   "download_url": "https://raw.githubusercontent.com/bonbon1121121992-cyber/clipstudio-ota/main/ota/ClipStudioPro_Update.zip",
-  "built_at": "2026-12-26T03:40:34.757416+00:00",
+  "built_at": "2026-12-26T03:53:58.427972+00:00",
   "manifest_url": "https://raw.githubusercontent.com/bonbon1121121992-cyber/clipstudio-ota/main/ota/manifest.json",
   "cloud_provider": "github",
   "repo": "bonbon1121121992-cyber/clipstudio-ota"
