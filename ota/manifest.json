@@ -1,11 +1,11 @@
 {
-  "version": "2.3.56",
-  "notes": "Phụ đề cực tốc 1-pass: ưu tiên phụ đề YouTube 0.01s, không chờ Gemini Audio, Whisper tiny nội bộ chỉ giải mã đúng đoạn cắt 50s (~4s) rồi ghép thẳng vào 1 pass FFmpeg.",
-  "sha256": "6d58f913cb8531c4c8a11d3e910b1934c4ab998cb14e5e2198470368c4048e43",
-  "size_bytes": 417593,
+  "version": "2.3.57",
+  "notes": "Tự động nhận diện & bỏ qua vĩnh viễn video Hội viên (Members-only), Riêng tư, Công chiếu (Premiere), 18+ khi theo dõi kênh — không lặp báo lỗi kênh #6 và tự nhảy sang video công khai tiếp theo.",
+  "sha256": "77e756f614579884ec4e782ed6ea4ccd95092a372de0814b2c4ca7d45dfecd1b",
+  "size_bytes": 418618,
   "file_count": 33,
   "download_url": "/api/update/bundle.zip",
-  "built_at": "2026-12-26T07:09:04.803987+00:00",
+  "built_at": "2026-12-26T08:02:32.095873+00:00",
   "bundle_file": "ClipStudioPro_Update.zip",
   "bridge_dir": "C:\\Users\\LUAN\\Desktop\\ClipStudioPro_Bridge",
   "http_url": ""
