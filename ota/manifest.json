@@ -1,11 +1,11 @@
 {
-  "version": "2.3.52",
-  "notes": "v2.3.52: Tang toc do toan dien Tai -> Cat -> Dang (trich khung hinh AI 1 luot FFmpeg nhanh gap 20 lan, tai mp4 mux san, xac nhan Proxy Chrome sieu toc ~0.3s).",
-  "sha256": "fa54b69a65bcc74f026c6f64655391c37cdb59ae443bd951b9afbdb8950e4e98",
-  "size_bytes": 415307,
+  "version": "2.3.53",
+  "notes": "v2.3.53: Sua loi tai nham phu de tieng Viet khi chon Tieng Anh (en) — uu tien dung phu de & tieu de Tieng Anh chuan My.",
+  "sha256": "2acc9eaaabef32713bc128fd17a379f8fc0a6e0d29e78ca826c5491315d7b684",
+  "size_bytes": 415423,
   "file_count": 33,
   "download_url": "https://raw.githubusercontent.com/bonbon1121121992-cyber/clipstudio-ota/main/ota/ClipStudioPro_Update.zip",
-  "built_at": "2026-12-26T06:17:45.382872+00:00",
+  "built_at": "2026-12-26T06:32:00.135805+00:00",
   "manifest_url": "https://raw.githubusercontent.com/bonbon1121121992-cyber/clipstudio-ota/main/ota/manifest.json",
   "cloud_provider": "github",
   "repo": "bonbon1121121992-cyber/clipstudio-ota"
