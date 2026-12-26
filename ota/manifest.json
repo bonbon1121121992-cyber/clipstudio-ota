@@ -1,11 +1,11 @@
 {
-  "version": "2.3.55",
-  "notes": "Tăng tốc x50 tải YouTube (luồng HLS + chỉ tải đoạn cắt thay vì cả video 1 tiếng, sửa lỗi treo 4 phút phụ đề 429), tăng tốc 30% cắt FFmpeg, sửa lỗi dấu nháy đơn tiếng Anh.",
-  "sha256": "b7659a9351244cf12847e9cf6a54fc03132799ef28a609d65bd74f66757622fb",
-  "size_bytes": 417065,
+  "version": "2.3.56",
+  "notes": "Phụ đề cực tốc 1-pass: ưu tiên phụ đề YouTube 0.01s, không chờ Gemini Audio, Whisper tiny nội bộ chỉ giải mã đúng đoạn cắt 50s (~4s) rồi ghép thẳng vào 1 pass FFmpeg.",
+  "sha256": "6d58f913cb8531c4c8a11d3e910b1934c4ab998cb14e5e2198470368c4048e43",
+  "size_bytes": 417593,
   "file_count": 33,
   "download_url": "/api/update/bundle.zip",
-  "built_at": "2026-12-26T07:05:43.993472+00:00",
+  "built_at": "2026-12-26T07:09:04.803987+00:00",
   "bundle_file": "ClipStudioPro_Update.zip",
   "bridge_dir": "C:\\Users\\LUAN\\Desktop\\ClipStudioPro_Bridge",
   "http_url": ""
