@@ -1,11 +1,11 @@
 {
-  "version": "2.3.47",
-  "notes": "v2.3.47: Tu dong giu may thuc suot qua trinh tai, cat va dang TikTok (tranh Windows tu ngu ngang chung lam dut video dang cat).",
-  "sha256": "25634d8e754b5316ec9b1fa2ad408a704b6fa0082fb21509bbf203de0b00e82f",
-  "size_bytes": 413306,
+  "version": "2.3.48",
+  "notes": "v2.3.48: Khoa giu may thuc TUYET DOI den khi cat & dang TikTok xong xuoi 100%, sau do cho 60s on dinh roi moi tu cho may ngu sau (tat quat & LED).",
+  "sha256": "ea903671eac8a71222e071486d44a32919e9c282befae2d4f19d45bd43022ee9",
+  "size_bytes": 414352,
   "file_count": 33,
   "download_url": "https://raw.githubusercontent.com/bonbon1121121992-cyber/clipstudio-ota/main/ota/ClipStudioPro_Update.zip",
-  "built_at": "2026-12-26T04:56:35.809231+00:00",
+  "built_at": "2026-12-26T04:59:47.692070+00:00",
   "manifest_url": "https://raw.githubusercontent.com/bonbon1121121992-cyber/clipstudio-ota/main/ota/manifest.json",
   "cloud_provider": "github",
   "repo": "bonbon1121121992-cyber/clipstudio-ota"
