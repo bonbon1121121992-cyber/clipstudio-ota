@@ -1,11 +1,11 @@
 {
-  "version": "2.3.46",
-  "notes": "v2.3.46: Va loi 'name _win_creationflags is not defined' khi bat AI Quet & Lam mo canh nhay cam.",
-  "sha256": "328d9dac7e9d90454c3c71607f6c984d666b1ce62d0815c0a5837ad1f8dbda3d",
-  "size_bytes": 413219,
+  "version": "2.3.47",
+  "notes": "v2.3.47: Tu dong giu may thuc suot qua trinh tai, cat va dang TikTok (tranh Windows tu ngu ngang chung lam dut video dang cat).",
+  "sha256": "25634d8e754b5316ec9b1fa2ad408a704b6fa0082fb21509bbf203de0b00e82f",
+  "size_bytes": 413306,
   "file_count": 33,
   "download_url": "https://raw.githubusercontent.com/bonbon1121121992-cyber/clipstudio-ota/main/ota/ClipStudioPro_Update.zip",
-  "built_at": "2026-12-26T04:02:13.832093+00:00",
+  "built_at": "2026-12-26T04:56:35.809231+00:00",
   "manifest_url": "https://raw.githubusercontent.com/bonbon1121121992-cyber/clipstudio-ota/main/ota/manifest.json",
   "cloud_provider": "github",
   "repo": "bonbon1121121992-cyber/clipstudio-ota"
