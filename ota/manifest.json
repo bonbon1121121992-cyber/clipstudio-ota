@@ -1,11 +1,11 @@
 {
-  "version": "2.3.61",
-  "notes": "Thêm chế độ 💥 Cao trào & Kịch tính nhất (Đầu + Giữa + Cuối): tự động phân tích biểu đồ YouTube Most-Replayed + đỉnh sóng âm thanh kịch tính (hét/còi hú/rượt đuổi) để chọn đúng 3 phân đoạn hấp dẫn nhất.",
-  "sha256": "524827435c3b14f8d341def57e50f8bb14819fd9c0f2c3b4c1a02909fef232b2",
-  "size_bytes": 420678,
+  "version": "2.3.62",
+  "notes": "Tự động dọn rác thư mục downloads/ (xoá video gốc quá 2 ngày hoặc vượt 800 MB) giúp treo máy dài ngày không đầy ổ cứng.",
+  "sha256": "66bd5397af9d9559ba6a91f9cf338f42e5a66b15745343363a4ba7ca4358745d",
+  "size_bytes": 421141,
   "file_count": 33,
   "download_url": "/api/update/bundle.zip",
-  "built_at": "2026-12-27T12:56:05.308833+00:00",
+  "built_at": "2026-12-27T13:04:45.386367+00:00",
   "bundle_file": "ClipStudioPro_Update.zip",
   "bridge_dir": "C:\\Users\\LUAN\\Desktop\\ClipStudioPro_Bridge",
   "http_url": ""
