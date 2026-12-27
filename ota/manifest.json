@@ -1,11 +1,11 @@
 {
-  "version": "2.3.60",
-  "notes": "Tối ưu phụ đề cực tốc cho chế độ Khúc Đầu + Giữa + Cuối (smart_story): chỉ tách lời thoại đúng 3 đoạn 50s thay vì cả video 30 phút (nhanh gấp 10 lần).",
-  "sha256": "55aefb0e3566c611dffcab1b125584ad20ebccab33684b3f407457dd874909a9",
-  "size_bytes": 419240,
+  "version": "2.3.61",
+  "notes": "Thêm chế độ 💥 Cao trào & Kịch tính nhất (Đầu + Giữa + Cuối): tự động phân tích biểu đồ YouTube Most-Replayed + đỉnh sóng âm thanh kịch tính (hét/còi hú/rượt đuổi) để chọn đúng 3 phân đoạn hấp dẫn nhất.",
+  "sha256": "524827435c3b14f8d341def57e50f8bb14819fd9c0f2c3b4c1a02909fef232b2",
+  "size_bytes": 420678,
   "file_count": 33,
   "download_url": "/api/update/bundle.zip",
-  "built_at": "2026-12-27T12:51:24.323812+00:00",
+  "built_at": "2026-12-27T12:56:05.308833+00:00",
   "bundle_file": "ClipStudioPro_Update.zip",
   "bridge_dir": "C:\\Users\\LUAN\\Desktop\\ClipStudioPro_Bridge",
   "http_url": ""
