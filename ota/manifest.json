@@ -1,11 +1,11 @@
 {
-  "version": "2.3.62",
-  "notes": "Tự động dọn rác thư mục downloads/ (xoá video gốc quá 2 ngày hoặc vượt 800 MB) giúp treo máy dài ngày không đầy ổ cứng.",
-  "sha256": "66bd5397af9d9559ba6a91f9cf338f42e5a66b15745343363a4ba7ca4358745d",
-  "size_bytes": 421141,
+  "version": "2.3.63",
+  "notes": "Tự động xoá sạch video gốc YouTube trong downloads/ ngay sau khi cắt & đăng xong; giữ nguyên toàn bộ clip đã cắt trong clips/ để người dùng tự quản lý thủ công.",
+  "sha256": "279beceae63b9d1aece8269f252801d874f6d0f181df4be6b108fd49075fe653",
+  "size_bytes": 421365,
   "file_count": 33,
   "download_url": "/api/update/bundle.zip",
-  "built_at": "2026-12-27T13:04:45.386367+00:00",
+  "built_at": "2026-12-27T13:17:30.219461+00:00",
   "bundle_file": "ClipStudioPro_Update.zip",
   "bridge_dir": "C:\\Users\\LUAN\\Desktop\\ClipStudioPro_Bridge",
   "http_url": ""
