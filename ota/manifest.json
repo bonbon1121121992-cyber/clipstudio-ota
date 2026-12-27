@@ -1,11 +1,11 @@
 {
-  "version": "2.3.59",
-  "notes": "Sửa triệt để lỗi net::ERR_INVALID_AUTH_CREDENTIALS khi Chrome mở TikTok Studio bằng cách định tuyến toàn bộ Proxy có tài khoản/mật khẩu qua LocalProxyRelay nội bộ.",
-  "sha256": "619102b7e512e5fe53a53e10df86f45326b987d1496edd86de2e4e1ebdcba2f1",
-  "size_bytes": 419008,
+  "version": "2.3.60",
+  "notes": "Tối ưu phụ đề cực tốc cho chế độ Khúc Đầu + Giữa + Cuối (smart_story): chỉ tách lời thoại đúng 3 đoạn 50s thay vì cả video 30 phút (nhanh gấp 10 lần).",
+  "sha256": "55aefb0e3566c611dffcab1b125584ad20ebccab33684b3f407457dd874909a9",
+  "size_bytes": 419240,
   "file_count": 33,
   "download_url": "/api/update/bundle.zip",
-  "built_at": "2026-12-26T08:14:39.465261+00:00",
+  "built_at": "2026-12-27T12:51:24.323812+00:00",
   "bundle_file": "ClipStudioPro_Update.zip",
   "bridge_dir": "C:\\Users\\LUAN\\Desktop\\ClipStudioPro_Bridge",
   "http_url": ""
