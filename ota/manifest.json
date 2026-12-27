@@ -1,11 +1,11 @@
 {
-  "version": "2.3.63",
-  "notes": "Tự động xoá sạch video gốc YouTube trong downloads/ ngay sau khi cắt & đăng xong; giữ nguyên toàn bộ clip đã cắt trong clips/ để người dùng tự quản lý thủ công.",
-  "sha256": "279beceae63b9d1aece8269f252801d874f6d0f181df4be6b108fd49075fe653",
-  "size_bytes": 421365,
+  "version": "2.3.64",
+  "notes": "Thêm Gói Trải Nghiệm 24 giờ miễn phí (Full tính năng, 1 lần/máy, chống cài lại & chống tua ngược đồng hồ) ngay trên màn hình kích hoạt + tuỳ chọn cấp Key 1 ngày (24h) trong Tool Mẹ.",
+  "sha256": "ef44119e69455cd3986a169db78a399ab991867b779d518c41017938b2047dee",
+  "size_bytes": 423463,
   "file_count": 33,
   "download_url": "/api/update/bundle.zip",
-  "built_at": "2026-12-27T13:17:30.219461+00:00",
+  "built_at": "2026-12-27T15:54:46.262633+00:00",
   "bundle_file": "ClipStudioPro_Update.zip",
   "bridge_dir": "C:\\Users\\LUAN\\Desktop\\ClipStudioPro_Bridge",
   "http_url": ""
