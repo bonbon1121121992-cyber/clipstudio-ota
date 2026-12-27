@@ -1,11 +1,11 @@
 {
-  "version": "2.3.65",
-  "notes": "Chỉ cho phép trải nghiệm 24h bằng Key do chủ Tool Mẹ cấp (bỏ nút tự dùng thử trên máy khách); giữ tuỳ chọn cấp Key Trải Nghiệm 24h (1 ngày) trong Tool Mẹ.",
-  "sha256": "7f3f7ab494a58b8584eda0d952aa6f0a6977b2f90663e07a89e1be57da28a502",
-  "size_bytes": 422524,
+  "version": "2.3.66",
+  "notes": "Thêm API /api/system/wol-channels để điện thoại Android WoL tự động đồng bộ danh sách kênh YouTube mới qua Wi-Fi mỗi khi thêm/xoá kênh trên ClipStudio Pro.",
+  "sha256": "b59d9309ac23b8a3d4fe59e47fb086652c1f50eb087151fe4d7dce6a4f466219",
+  "size_bytes": 423033,
   "file_count": 33,
   "download_url": "/api/update/bundle.zip",
-  "built_at": "2026-12-27T16:07:51.017279+00:00",
+  "built_at": "2026-12-27T17:14:20.301673+00:00",
   "bundle_file": "ClipStudioPro_Update.zip",
   "bridge_dir": "C:\\Users\\LUAN\\Desktop\\ClipStudioPro_Bridge",
   "http_url": ""
