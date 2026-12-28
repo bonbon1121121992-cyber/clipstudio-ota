@@ -1,9 +1,9 @@
 {
-  "version": "2.1.24",
-  "notes": "Giới hạn 3 video/ngày/tab theo dõi chống spam, thêm tùy chọn cấp Key Trải Nghiệm 24h (1 ngày) trong Tool Mẹ, tích hợp GitHub 24/7 Cloud OTA 1-chạm.",
-  "sha256": "9e8a073e6b3bf697b8daf5194146eb59f5c15848684a454aa0708188f22cd495",
-  "size_bytes": 778616,
+  "version": "2.1.25",
+  "notes": "Tự động hiện thông báo nổi trên Tool Con mỗi khi có bản cập nhật mới (kiểm tra lúc mở app & định kỳ 15 phút) kèm nút Cập Nhật Ngay 1 chạm.",
+  "sha256": "66f9d87936e144924b99b83662720a780010c81e5835c33cac1aa9b091a430ca",
+  "size_bytes": 779298,
   "file_count": 24,
   "download_url": "VietHoaFBPro_Update.zip",
-  "built_at": "2026-12-28T04:46:18.734246+00:00"
+  "built_at": "2026-12-28T05:06:08.420199+00:00"
 }
