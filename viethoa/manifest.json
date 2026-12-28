@@ -1,9 +1,9 @@
 {
-  "version": "2.1.25",
-  "notes": "Tự động hiện thông báo nổi trên Tool Con mỗi khi có bản cập nhật mới (kiểm tra lúc mở app & định kỳ 15 phút) kèm nút Cập Nhật Ngay 1 chạm.",
-  "sha256": "66f9d87936e144924b99b83662720a780010c81e5835c33cac1aa9b091a430ca",
-  "size_bytes": 779298,
+  "version": "2.1.26",
+  "notes": "Mở khoá toàn bộ 25 giọng đọc 48kHz VieNeu AI (đủ 3 miền Bắc-Trung-Nam, miễn phí vô hạn), nâng cấp dịch nối mạch ngữ cảnh 2 câu trước đó & chuyển động cơ dịch offline sang Qwen2.5-7B siêu mượt không bao giờ hết token.",
+  "sha256": "848d328eff89bcbac0380ddb721005e421791469b0d1c2776bc0b8e6c4bab17c",
+  "size_bytes": 780304,
   "file_count": 24,
   "download_url": "VietHoaFBPro_Update.zip",
-  "built_at": "2026-12-28T05:06:08.420199+00:00"
+  "built_at": "2026-12-28T14:54:10.515422+00:00"
 }
