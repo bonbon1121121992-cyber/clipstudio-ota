@@ -1,9 +1,9 @@
 {
-  "version": "2.1.26",
-  "notes": "Mở khoá toàn bộ 25 giọng đọc 48kHz VieNeu AI (đủ 3 miền Bắc-Trung-Nam, miễn phí vô hạn), nâng cấp dịch nối mạch ngữ cảnh 2 câu trước đó & chuyển động cơ dịch offline sang Qwen2.5-7B siêu mượt không bao giờ hết token.",
-  "sha256": "848d328eff89bcbac0380ddb721005e421791469b0d1c2776bc0b8e6c4bab17c",
-  "size_bytes": 780304,
+  "version": "2.1.27",
+  "notes": "Nâng cấp nghe tiếng Trung lên Whisper small (giảm 3 lần lỗi nghe nhầm chữ Hán), bổ sung từ điển chuẩn Tiên hiệp/Hệ thống/Review cho Ollama Qwen2.5-7B, 25 giọng 48kHz & giới hạn 3 video/ngày.",
+  "sha256": "7e9201411fc2dc2bcebe1d31f1973d695febb14247681cc636f02fc765531d09",
+  "size_bytes": 780567,
   "file_count": 24,
   "download_url": "VietHoaFBPro_Update.zip",
-  "built_at": "2026-12-28T14:54:10.515422+00:00"
+  "built_at": "2026-12-28T15:06:39.024364+00:00"
 }
