@@ -1,11 +1,11 @@
 {
-  "version": "2.3.67",
-  "notes": "Liên kết đồng bộ nghỉ/ngủ giữa ClipStudio Pro & VietHoaFBPro (:8002): luôn chờ cả 2 tool tải/cắt/đăng xong 100% mới cho PC ngủ sâu; sửa lỗi kẹt khóa giữ thức Win32 theo luồng khiến quạt không tự tắt.",
-  "sha256": "f8e4430b67896b30549376f44ec48897ec69eddc2869ea7a0894d045afc14e74",
-  "size_bytes": 424118,
+  "version": "2.3.68",
+  "notes": "Tự động hiện thông báo nổi trên Tool Con mỗi khi có phiên bản mới (kiểm tra lúc mở app & định kỳ mỗi 15 phút) kèm nút Cập Nhật Ngay 1 chạm.",
+  "sha256": "46293e12889c77e63b03b9b80591e1d2f3fceec4f61efb7167a84ffbe6fe9767",
+  "size_bytes": 424745,
   "file_count": 33,
   "download_url": "/api/update/bundle.zip",
-  "built_at": "2026-12-28T02:43:06.572734+00:00",
+  "built_at": "2026-12-28T05:05:42.900571+00:00",
   "bundle_file": "ClipStudioPro_Update.zip",
   "bridge_dir": "C:\\Users\\LUAN\\Desktop\\ClipStudioPro_Bridge",
   "http_url": ""
