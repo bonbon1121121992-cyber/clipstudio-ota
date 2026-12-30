@@ -1,11 +1,11 @@
 {
-  "version": "2.3.69",
-  "notes": "Chi hien thong bao cap nhat 1 lan khi khach mo Tool Con (bo nhac lap lai moi 15 phut) va ghi nho lua chon De sau cho tung phien ban.",
-  "sha256": "44680469fff7e6f299d7b141a1df880c2204cc6debeae2bd50803ff35747c28a",
-  "size_bytes": 424776,
+  "version": "2.3.70",
+  "notes": "Tat han thong bao cap nhat tren Tool Me; Tool Con chi hien bao 1 lan khi co ban moi.",
+  "sha256": "9228d35d732b83d529699ccc4270f468a0549d307805118c85d09b847c47e3c7",
+  "size_bytes": 424803,
   "file_count": 33,
   "download_url": "https://raw.githubusercontent.com/bonbon1121121992-cyber/clipstudio-ota/main/ota/ClipStudioPro_Update.zip",
-  "built_at": "2026-12-30T00:20:05.839704+00:00",
+  "built_at": "2026-12-30T00:24:20.993101+00:00",
   "manifest_url": "https://raw.githubusercontent.com/bonbon1121121992-cyber/clipstudio-ota/main/ota/manifest.json",
   "cloud_provider": "github",
   "repo": "bonbon1121121992-cyber/clipstudio-ota"
