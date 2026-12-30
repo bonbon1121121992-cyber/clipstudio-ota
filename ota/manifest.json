@@ -1,12 +1,12 @@
 {
-  "version": "2.3.68",
-  "notes": "Tự động hiện thông báo nổi trên Tool Con mỗi khi có phiên bản mới (kiểm tra lúc mở app & định kỳ mỗi 15 phút) kèm nút Cập Nhật Ngay 1 chạm.",
-  "sha256": "46293e12889c77e63b03b9b80591e1d2f3fceec4f61efb7167a84ffbe6fe9767",
-  "size_bytes": 424745,
+  "version": "2.3.69",
+  "notes": "Chi hien thong bao cap nhat 1 lan khi khach mo Tool Con (bo nhac lap lai moi 15 phut) va ghi nho lua chon De sau cho tung phien ban.",
+  "sha256": "44680469fff7e6f299d7b141a1df880c2204cc6debeae2bd50803ff35747c28a",
+  "size_bytes": 424776,
   "file_count": 33,
-  "download_url": "/api/update/bundle.zip",
-  "built_at": "2026-12-28T05:05:42.900571+00:00",
-  "bundle_file": "ClipStudioPro_Update.zip",
-  "bridge_dir": "C:\\Users\\LUAN\\Desktop\\ClipStudioPro_Bridge",
-  "http_url": ""
+  "download_url": "https://raw.githubusercontent.com/bonbon1121121992-cyber/clipstudio-ota/main/ota/ClipStudioPro_Update.zip",
+  "built_at": "2026-12-30T00:20:05.839704+00:00",
+  "manifest_url": "https://raw.githubusercontent.com/bonbon1121121992-cyber/clipstudio-ota/main/ota/manifest.json",
+  "cloud_provider": "github",
+  "repo": "bonbon1121121992-cyber/clipstudio-ota"
 }
