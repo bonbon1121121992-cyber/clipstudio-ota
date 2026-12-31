@@ -1,11 +1,11 @@
 {
-  "version": "2.3.71",
-  "notes": "Chong loi 503 khi quet kenh YouTube, chi lay duy nhat video moi nhat, gioi han 3 clip/kenh/ngay, tang toc dang Pre-warmed Tab (~2p15s/3 clip), aria2c 16 luong va tu dong ngu sau 10p ranh.",
-  "sha256": "5bd008bf26232fe151efd337df9f59a712815acb263b4f1e026575a1ec9287e4",
-  "size_bytes": 427474,
+  "version": "2.3.72",
+  "notes": "Chi bat video vua moi dang trong vong 5 phut (qua 5 phut tu dong bo qua cho video moi tiep theo), ket hop Anti-503 & gioi han 3 clip/kenh/ngay.",
+  "sha256": "e8d7aa0daeb7c112aeccade5794c8911db72ce4481bd575bdd965eed39a5ca7c",
+  "size_bytes": 428179,
   "file_count": 33,
   "download_url": "https://raw.githubusercontent.com/bonbon1121121992-cyber/clipstudio-ota/main/ota/ClipStudioPro_Update.zip",
-  "built_at": "2026-12-31T00:06:17.613659+00:00",
+  "built_at": "2026-12-31T00:08:17.294764+00:00",
   "manifest_url": "https://raw.githubusercontent.com/bonbon1121121992-cyber/clipstudio-ota/main/ota/manifest.json",
   "cloud_provider": "github",
   "repo": "bonbon1121121992-cyber/clipstudio-ota"
