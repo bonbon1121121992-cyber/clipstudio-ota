@@ -1,11 +1,11 @@
 {
-  "version": "2.3.70",
-  "notes": "Tat han thong bao cap nhat tren Tool Me; Tool Con chi hien bao 1 lan khi co ban moi.",
-  "sha256": "9228d35d732b83d529699ccc4270f468a0549d307805118c85d09b847c47e3c7",
-  "size_bytes": 424803,
+  "version": "2.3.71",
+  "notes": "Chong loi 503 khi quet kenh YouTube, chi lay duy nhat video moi nhat, gioi han 3 clip/kenh/ngay, tang toc dang Pre-warmed Tab (~2p15s/3 clip), aria2c 16 luong va tu dong ngu sau 10p ranh.",
+  "sha256": "5bd008bf26232fe151efd337df9f59a712815acb263b4f1e026575a1ec9287e4",
+  "size_bytes": 427474,
   "file_count": 33,
   "download_url": "https://raw.githubusercontent.com/bonbon1121121992-cyber/clipstudio-ota/main/ota/ClipStudioPro_Update.zip",
-  "built_at": "2026-12-30T00:24:20.993101+00:00",
+  "built_at": "2026-12-31T00:06:17.613659+00:00",
   "manifest_url": "https://raw.githubusercontent.com/bonbon1121121992-cyber/clipstudio-ota/main/ota/manifest.json",
   "cloud_provider": "github",
   "repo": "bonbon1121121992-cyber/clipstudio-ota"
